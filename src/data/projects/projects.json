@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "Radio Conexión LATAM",
+    "eyebrow": "Plataforma de radio digital",
+    "description": "Plataforma web de radio digital para conectar a Latinoamérica con el resto del mundo mediante transmisiones en vivo, noticias, música, cultura y contenido multimedia.",
+    "longDescription": "Aplicación full-stack desarrollada para Radio Conexión LATAM, una emisora digital peruana con base en Tacna. La plataforma permite gestionar y publicar contenidos de la emisora, presentar la programación y noticias, integrar la transmisión de radio en línea y ofrecer contenido multimedia como podcasts. El sistema cuenta con un backend desarrollado en Python y una arquitectura orientada a la gestión dinámica de contenidos, utilizando PostgreSQL como sistema de base de datos y TypeScript para la implementación del frontend y la interacción con la plataforma.",
+    "role": "Desarrollo full-stack (backend y frontend)",
+    "stack": ["Python", "TypeScript", "PostgreSQL", "HTML5", "CSS3", "API REST"],
+    "features": [
+      "Transmisión de radio en línea las 24 horas",
+      "Reproductor de audio integrado para escuchar la emisora desde la web",
+      "Gestión y publicación de noticias y contenidos de actualidad",
+      "Publicación y organización de contenido multimedia y podcasts",
+      "Secciones orientadas a música, cultura, diversidad e inclusión",
+      "Gestión dinámica de contenidos mediante backend en Python y base de datos PostgreSQL",
+      "Interfaz web desarrollada con TypeScript para una experiencia interactiva y adaptable",
+      "Integración de servicios y contenidos orientados a una audiencia latinoamericana global"
+    ],
+    "images": [
+      "radio-conexion-latam-1.png",
+      "radio-conexion-latam-2.png",
+      "radio-conexion-latam-3.png"
+    ],
+    "github": "",
+    "demo": "https://www.radioconexionlatam.net.pe/",
+    "year": 2026
+  },
+  {
+    "id": 2,
+    "title": "Sistema de Gestión de Restaurante",
+    "eyebrow": "SaaS gastronómico",
+    "description": "Sistema integral de gestión para restaurantes, orientado al control de productos, personal, mesas, ventas y métricas del negocio.",
+    "longDescription": "Aplicación full-stack desarrollada para centralizar y digitalizar la administración de un restaurante. El sistema permite gestionar el catálogo de productos, incluyendo platillos, bebidas y postres, además de administrar el personal y controlar el estado y disponibilidad de las mesas. También incorpora un módulo de ventas para registrar consumos y generar boletas de venta, junto con un apartado de métricas que permite visualizar información relevante del negocio y facilitar la toma de decisiones.",
+    "role": "Desarrollo full-stack (backend y frontend)",
+    "stack": [
+      "PHP 8.4",
+      "Symfony 8",
+      "Doctrine ORM",
+      "PostgreSQL",
+      "Vue 3",
+      "Pinia",
+      "Vue Router",
+      "Tailwind CSS v4",
+      "Webpack Encore",
+      "JWT (Lexik)"
+    ],
+    "features": [
+      "Autenticación y gestión de usuarios con roles y permisos",
+      "Administración del catálogo de productos clasificados en platillos, bebidas y postres",
+      "Gestión de precios, disponibilidad y datos de los productos",
+      "Gestión del personal del restaurante y sus respectivos roles",
+      "Control visual del estado de las mesas, incluyendo mesas libres y ocupadas",
+      "Registro y gestión de pedidos y consumos asociados a las mesas",
+      "Generación de boletas de venta a partir de las operaciones realizadas",
+      "Historial de ventas y consultas de operaciones registradas",
+      "Dashboard de métricas con indicadores sobre ventas, productos y rendimiento del restaurante",
+      "Visualización de información estadística para apoyar la toma de decisiones"
+    ],
+    "images": [
+      "gestion-restaurante-1.png",
+      "gestion-restaurante-2.png",
+      "gestion-restaurante-3.png",
+      "gestion-restaurante-4.png"
+    ],
+    "github": "",
+    "demo": "",
+    "year": 2026
+  },
+  {
+    "id": 3,
+    "title": "Gestión de Expedientes Legales",
+    "eyebrow": "SaaS jurídico",
+    "description": "Sistema de gestión de expedientes para estudios jurídicos, con portal diferenciado para abogados y clientes.",
+    "longDescription": "Aplicación full-stack para digitalizar la gestión de expedientes legales: control de clientes, expedientes, documentos con OCR, plazos judiciales y reportes exportables. Implementa autenticación JWT con roles jerárquicos (Admin, Abogado, Asistente, Cliente), donde cada cliente solo accede a sus propios expedientes y documentos marcados como visibles, mientras que el equipo interno tiene visibilidad completa sobre casos, documentos y vencimientos.",
+    "role": "Desarrollo full-stack (backend y frontend)",
+    "stack": [
+      "PHP 8.4",
+      "Symfony 8",
+      "Doctrine ORM",
+      "PostgreSQL",
+      "Vue 3",
+      "Pinia",
+      "Vue Router",
+      "Tailwind CSS v4",
+      "Webpack Encore",
+      "JWT (Lexik)"
+    ],
+    "features": [
+      "Autenticación JWT con jerarquía de roles (Admin, Abogado, Asistente, Cliente)",
+      "Gestión de expedientes con estados, prioridades y plazos judiciales",
+      "Carga segura de documentos (multipart) con almacenamiento privado fuera del directorio público",
+      "Extracción de texto (OCR) sobre documentos para búsqueda documental",
+      "Portal de cliente con visibilidad restringida a sus propios expedientes",
+      "Reportes exportables (Excel) por cliente, estado y vencimientos"
+    ],
+    "images": [
+      "gestion-expedientes-1.png",
+      "gestion-expedientes-2.png",
+      "gestion-expedientes-3.png"
+    ],
+    "github": "",
+    "demo": "",
+    "year": 2026
+  }
+]
